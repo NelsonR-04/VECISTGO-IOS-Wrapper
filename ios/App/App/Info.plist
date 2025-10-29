@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>VECI STGO</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(MARKETING_VERSION)</string>
+    <key>CFBundleVersion</key>
+    <string>$(CURRENT_PROJECT_VERSION)</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+      <string>armv7</string>
+    </array>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationPortraitUpsideDown</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <true/>
+    <!-- Camera Permission -->
+    <key>NSCameraUsageDescription</key>
+    <string>VECI necesita acceso a la cámara para que puedas tomar fotos y videos de reportes.</string>
+    <!-- Photo Library Permission -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>VECI necesita acceso a tu galería para seleccionar fotos y videos para tus reportes.</string>
+    <!-- Location Permission (if needed for reports) -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>VECI necesita tu ubicación para asociar reportes con tu dirección.</string>
+    <!-- Prevent backup of cache files -->
+    <key>UIFileSharingEnabled</key>
+    <false/>
+    <!-- Allow arbitrary loads for specific domains -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+      <key>NSAllowsArbitraryLoads</key>
+      <false/>
+      <key>NSExceptionDomains</key>
+      <dict>
+        <key>munistgo.cl</key>
+        <dict>
+          <key>NSIncludesSubdomains</key>
+          <true/>
+          <key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
+          <false/>
+          <key>NSTemporaryExceptionMinimumTLSVersion</key>
+          <string>TLSv1.2</string>
+        </dict>
+        <key>claveunica.gob.cl</key>
+        <dict>
+          <key>NSIncludesSubdomains</key>
+          <true/>
+          <key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
+          <false/>
+        </dict>
+      </dict>
+    </dict>
+    <!-- URL Schemes for OAuth (Clave Única + Google) -->
+    <key>CFBundleURLTypes</key>
+    <array>
+      <key>CFBundleURLSchemes</key>
+      <array>
+        <string>cl.munistgo.vecistgo</string>
+        <string>com.googleusercontent.apps.459322412195-6ji1dd3ntom79123te7lgn492ctrvegp</string>
+      </array>
+    </array>
+    <!-- Support Universal Links -->
+    <key>com.apple.developer.associated-domains</key>
+    <array>
+      <string>applinks:veci.munistgo.cl</string>
+    </array>
+  </dict>
+</plist>
